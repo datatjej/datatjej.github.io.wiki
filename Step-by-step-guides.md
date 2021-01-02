@@ -1,0 +1,9 @@
+Welcome to the datatjej.github.io wiki!
+
+## Download the Flicker30k dataset from Kaggle onto mltgpu
+
+1. Create a [virtual environment](https://datatjej.github.io/Skapa-en-virtuell-milj%C3%B6-f%C3%B6r-Python-med-conda/) for Kaggle on the mltgpu: `conda create -n kaggle_env python=3.7` (this requires that you first install conda)<br>
+2. Activate the environment: `conda activate kaggle_env`<br>
+3. Install the kaggle package: `python3 -m pip install kaggle` <br>
+4. Go to the [Flicker image dataset page](https://www.kaggle.com/hsankesara/flickr-image-dataset) on Kaggle. Click on the three vertical dots next to "New notebook" and then "Copy API command".<br>
+5. Go to the folder where you want to download the dataset and copy-past the command.<br>
