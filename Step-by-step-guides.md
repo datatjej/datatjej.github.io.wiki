@@ -3,6 +3,9 @@ Welcome to the datatjej.github.io wiki!
 ## Check GPU usage continuously
 1. `nvidia-smi -l 1`
 
+## Check which users are running what jobs on the GPU
+1. `ps -up `nvidia-smi -q -x | grep pid | sed -e 's/<pid>//g' -e 's/<\/pid>//g' -e 's/^[[:space:]]*//'``
+
 ## Download the Flicker30k dataset from Kaggle onto mltgpu
 
 1. Create a [virtual environment](https://datatjej.github.io/Skapa-en-virtuell-milj%C3%B6-f%C3%B6r-Python-med-conda/) for Kaggle on the mltgpu: `conda create -n kaggle_env python=3.7` (this requires that you first install conda)<br>
