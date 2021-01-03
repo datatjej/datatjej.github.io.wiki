@@ -1,7 +1,8 @@
 Welcome to the datatjej.github.io wiki!
 
 ## Ubuntu terminal shortcuts
-* Use forward slash `/`to search for a string after opening a file with vim (`vi`)
+* Use `grep -R "some_string" *` to find all files in a directory containing some string.
+* Use forward slash `/`to **search for a string** after opening a file with vim (`vi`).
 
 ## Check GPU usage continuously
 1. `nvidia-smi -l 1`
