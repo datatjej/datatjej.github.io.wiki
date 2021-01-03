@@ -4,7 +4,7 @@ Welcome to the datatjej.github.io wiki!
 1. `nvidia-smi -l 1`
 
 ## Check which users are running what jobs on the GPU
-1. `ps -up `nvidia-smi -q -x | grep pid | sed -e 's/<pid>//g' -e 's/<\/pid>//g' -e 's/^[[:space:]]*//'``
+1. `ps -up \`nvidia-smi -q -x | grep pid | sed -e 's/<pid>//g' -e 's/<\/pid>//g' -e 's/^[[:space:]]*//'\` `
 
 ## Download the Flicker30k dataset from Kaggle onto mltgpu
 
