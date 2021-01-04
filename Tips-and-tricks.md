@@ -4,6 +4,13 @@ Welcome to the datatjej.github.io wiki!
 * For *cursive text*: `\emph{text goes here}`
 * For **bold text**: `\textbf{text goes here}`
 * For `code` font: `\texttt{\text goes here}`
+* For url: `\url{http://acl2020.org/downloads/acl2020-templates.zip}`
+* For quote (with indentation on both sides): `\begin{quote} ... \end{quote}`
+* Link to appendix: "Refer to Appendices`~\ref{sec:appendix}` and `\ref{sec:supplemental}` for further information." <br>
+NB: this assumes that the "Appendices" section has a label:<br> 
+
+`\section{Appendices}`<br>
+`\label{sec:appendix}`<br>
 
 ## Ubuntu terminal shortcuts
 * Use `grep -R "some_string" *` to find all files in a directory containing some string.
