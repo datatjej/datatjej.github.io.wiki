@@ -1,5 +1,8 @@
 Welcome to the datatjej.github.io wiki!
 
+## Latex cheat sheet
+* For cursive text, use: `\emph{text goes here}`
+
 ## Ubuntu terminal shortcuts
 * Use `grep -R "some_string" *` to find all files in a directory containing some string.
 * Use forward slash `/`to **search for a string** after opening a file with vim (`vi`).
