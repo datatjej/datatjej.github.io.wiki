@@ -9,6 +9,7 @@ Welcome to the datatjej.github.io wiki!
 * For (Gusfield 1997) reference: `\citep{Gusfield:97}`
 * For "Gusfield (1997) showed that..." reference: "`\citet{Gusfield:97}` showed that..."
 * For paragraph: `\paragraph{text goes here}`
+* Escape Latex-specific characters (e.g. %) with backslash: `\%`
 * Link to appendix: "Refer to Appendices`~\ref{sec:appendix}` and `\ref{sec:supplemental}` for further information." <br>
 NB: this assumes that the "Appendices" section has a label:<br> 
 
