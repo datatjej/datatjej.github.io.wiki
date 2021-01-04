@@ -6,6 +6,8 @@ Welcome to the datatjej.github.io wiki!
 * For `code` font: `\texttt{\text goes here}`
 * For url: `\url{http://acl2020.org/downloads/acl2020-templates.zip}`
 * For quote (with indentation on both sides): `\begin{quote} ... \end{quote}`
+* For (Gusfield 1997) reference: `\citep{Gusfield:97}`
+* For "Gusfield (1997) showed that..." reference: "`\citet{Gusfield:97}` showed that..."
 * Link to appendix: "Refer to Appendices`~\ref{sec:appendix}` and `\ref{sec:supplemental}` for further information." <br>
 NB: this assumes that the "Appendices" section has a label:<br> 
 
