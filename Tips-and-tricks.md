@@ -3,6 +3,7 @@ Welcome to the datatjej.github.io wiki!
 ## Latex cheat sheet
 * For *cursive text*: `\emph{text goes here}`
 * For **bold text**: `\textbf{text goes here}`
+* For `code` font: `\texttt{\text goes here}`
 
 ## Ubuntu terminal shortcuts
 * Use `grep -R "some_string" *` to find all files in a directory containing some string.
