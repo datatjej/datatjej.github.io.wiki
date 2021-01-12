@@ -24,6 +24,7 @@ NB: this assumes that the "Appendices" section has a label:<br>
     `\caption{my tree}` <br>
     `\label{fig:mytree}` <br>
     `\end{figure}` <br>
+* Double click on image or other element in the Latex compiler window to get to the relevant section in the code.
 
 ## Ubuntu terminal shortcuts
 * Use `grep -R "some_string" *` to find all files in a directory containing some string.
