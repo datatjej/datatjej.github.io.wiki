@@ -18,7 +18,7 @@ NB: this assumes that the "Appendices" section has a label:<br>
 
 * For inserting an image:
 
-    `\usepackage{graphicx}`<br><br>  
+    `\usepackage{graphicx}`<br>
     `\begin{figure}[H]` <br>
     `\centering` <br>
     `\includegraphics[width=7cm]{images/tree.jpg}` <br>
