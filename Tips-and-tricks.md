@@ -13,8 +13,8 @@ Welcome to the datatjej.github.io wiki!
 * Link to appendix: "Refer to Appendices`~\ref{sec:appendix}` and `\ref{sec:supplemental}` for further information." <br>
 NB: this assumes that the "Appendices" section has a label:<br> 
 
-`\section{Appendices}`<br>
-`\label{sec:appendix}`<br>
+   `\section{Appendices}`<br>
+   `\label{sec:appendix}`<br>
 
 * For inserting an image:
 
