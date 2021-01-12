@@ -16,6 +16,15 @@ NB: this assumes that the "Appendices" section has a label:<br>
 `\section{Appendices}`<br>
 `\label{sec:appendix}`<br>
 
+* For inserting an image:
+
+    `\begin{figure}[H]` <br>
+    `\centering` <br>
+    `\includegraphics[width=7cm]{images/tree.jpg}` <br>
+    `\caption{my tree}` <br>
+    `\label{fig:mytree}` <br>
+    `\end{figure}` <br>
+
 ## Ubuntu terminal shortcuts
 * Use `grep -R "some_string" *` to find all files in a directory containing some string.
 * Use forward slash `/`to **search for a string** after opening a file with vim (`vi`).
