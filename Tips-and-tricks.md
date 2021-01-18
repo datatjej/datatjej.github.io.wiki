@@ -29,6 +29,12 @@ NB: this assumes that the "Appendices" section has a label:<br>
     `\end{figure}` <br>
 * Double click on image or other element in the Latex compiler window to get to the relevant section in the code.
 
+## Jupyter Notebook (via mltgpu)
+
+* Do `ssh -p 62266 guserbto@mltgpu.flov.gu.se`
+* Do `jupyter notebook` in the right folder. Notice the port number that's displayed in the URL. 
+* Open another terminal window and do: `ssh -N -f -L localhost:8949:localhost:8949 -p 62266 guserbto@mltgpu.flov.gu.se` where `8949`is the previously displayed port. 
+
 ## Ubuntu terminal shortcuts
 * Use `grep -R "some_string" *` to find all files in a directory containing some string.
 * Use forward slash `/`to **search for a string** after opening a file with vim (`vi`).
