@@ -16,7 +16,7 @@ NB: this assumes that the "Appendices" section has a label:<br>
    `\section{Appendices}`<br>
    `\label{sec:appendix}`<br>
 
-* For inserting an image:
+* For inserting an image, create an image folder with the image and then add the following:
 
     `\usepackage{graphicx}`#put this at the top of the document with the other packages <br>
     `\usepackage{float}`   #put this at the top of the document with the other packages <br><br>
@@ -27,6 +27,7 @@ NB: this assumes that the "Appendices" section has a label:<br>
     `\caption{my tree}` <br>
     `\label{fig:mytree}` <br>
     `\end{figure}` <br>
+
 * Double click on image or other element in the Latex compiler window to get to the relevant section in the code.
 
 ## Jupyter Notebook (via mltgpu)
