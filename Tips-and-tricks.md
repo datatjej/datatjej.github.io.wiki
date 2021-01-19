@@ -16,7 +16,7 @@ NB: this assumes that the "Appendices" section has a label:<br>
    `\section{Appendices}`<br>
    `\label{sec:appendix}`<br>
 
-* For inserting an image, create an image folder with the image and then add the following:
+* For inserting an image, create an image folder with the image and then add the following to your text document:
 
     `\usepackage{graphicx}`#put this at the top of the document with the other packages <br>
     `\usepackage{float}`   #put this at the top of the document with the other packages <br><br>
