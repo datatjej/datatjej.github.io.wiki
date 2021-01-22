@@ -34,7 +34,7 @@ NB: this assumes that the "Appendices" section has a label:<br>
 
 * Do `ssh -p 62266 guserbto@mltgpu.flov.gu.se`
 * Do `jupyter notebook` in the right folder. Notice the port number that's displayed in the URL. 
-* Open another terminal window and do: `ssh -N -f -L localhost:8949:localhost:8949 -p 62266 guserbto@mltgpu.flov.gu.se` where `8949`is the previously displayed port. 
+* Open another terminal window (without logging into mltgpu) and do: `ssh -N -f -L localhost:8949:localhost:8949 -p 62266 guserbto@mltgpu.flov.gu.se` where `8949`is the previously displayed port. 
 
 ## Ubuntu terminal shortcuts
 * Check size of directories: `du -h --max-depth=1`
