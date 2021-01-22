@@ -38,6 +38,9 @@ NB: this assumes that the "Appendices" section has a label:<br>
 
 ## Ubuntu terminal shortcuts
 * Check size of directories: `du -h --max-depth=1`
+* Empty the trash:
+1. `cd .local/share/Trash/files`
+2. `rm -rf *`  
 * Use `grep -R "some_string" *` to find all files in a directory containing some string.
 * Use forward slash `/`to **search for a string** after opening a file with vim (`vi`).
 * Check Linux distribution: `hostnamectl`
