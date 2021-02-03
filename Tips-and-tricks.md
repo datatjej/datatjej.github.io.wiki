@@ -30,6 +30,12 @@ NB: this assumes that the "Appendices" section has a label:<br>
 
 * Double click on image or other element in the Latex compiler window to get to the relevant section in the code.
 
+## Copy FROM local machine TO mltgpu
+* `scp -r -P 62266 diryouwanttocopy guserbto@mltgpu.flov.gu.se:`
+
+## Copy TO local machine FROM mltgpu
+* `scp -r -P 62266 guserbto@mltgpu.flov.gu.se:/home/guserbto@GU.GU.SE/diryouwanttocopy .` <-- the dot represents the current directory on your local machine
+
 ## Jupyter Notebook (If there are any trobules opening it via mltgpu itself)
 
 * Do `ssh -p 62266 guserbto@mltgpu.flov.gu.se`
