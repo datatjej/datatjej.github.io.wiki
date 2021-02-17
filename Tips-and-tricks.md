@@ -1,9 +1,12 @@
 Welcome to the datatjej.github.io wiki!
 
 ## LaTeX cheat sheet
-* For *cursive text*: `\emph{text goes here}`
-* For **bold text**: `\textbf{text goes here}`
-* For `code` font: `\texttt{\text goes here}`
+* For *cursive text*: `\textit{}`
+* For *emphasized text*: `\emph{}`
+* For **bold text**: `\textbf{}`
+* For `code` font: `\texttt{}`
+* For fancy small caps: \textsc{}`
+* For mathematical formulas: `\[`...`\]`
 * For url: `\url{http://acl2020.org/downloads/acl2020-templates.zip}`
 * For quote (with indentation on both sides): `\begin{quote} ... \end{quote}`
 * For (Gusfield 1997) reference: `\citep{Gusfield:97}`
