@@ -39,6 +39,10 @@ NB: this assumes that the "Appendices" section has a label:<br>
 ## Copy TO local machine FROM mltgpu
 * `scp -r -P 62266 guserbto@mltgpu.flov.gu.se:/home/guserbto@GU.GU.SE/diryouwanttocopy .` <-- the dot represents the current directory on your local machine
 
+## Tensor/GPU --> Numpy/CPU and vice versa
+- `data = torch.from_numpy(data).cuda()`
+- `data = data.cpu().detach().numpy()`
+
 ## Jupyter Notebook (If there are any trobules opening it via mltgpu itself)
 
 * Do `ssh -p 62266 guserbto@mltgpu.flov.gu.se`
