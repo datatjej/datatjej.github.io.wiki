@@ -58,6 +58,7 @@ NB: this assumes that the "Appendices" section has a label:<br>
 * Use forward slash `/`to **search for a string** after opening a file with vim (`vi`).
 * Check Linux distribution: `hostnamectl`
 * Check Ubuntu version of Windows Subsystem for Linux: `lsb_release -d`
+* List hidden files with the -a flag: `ls -a` 
 
 ## Check GPU usage continuously
 1. `nvidia-smi -l 1`
