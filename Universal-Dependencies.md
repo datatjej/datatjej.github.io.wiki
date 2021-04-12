@@ -3,7 +3,12 @@
 - dependent clause of a verb or adjective
 - has an internal subject which functions like an object of the verb/adjective
 
-“He <u>says</u> that you **like** to swim”           ccomp(says, like) <br>
+| Example   | Dependency(head, dependent) |
+| ----------- | ----------- |
+| “He <u>says</u> that you **like** to swim” |  ccomp(says, like) <br> |
+| Paragraph   | Text        |
+
+
 “I am <u>certain</u> that he **did** it”             ccomp(certain, did) <br>
 "We <u>started</u> **digging**"                      ccomp(started, digging) <br>
 "The important thing <u>is</u> to **keep** calm"     ccomp(is, keep) <br>
