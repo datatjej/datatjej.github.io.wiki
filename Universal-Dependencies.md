@@ -41,3 +41,16 @@
 | "I just want a simple <u>way</u> to **get** my discount." | acl(way, get)  |
 | "<u>She</u> entered the room **sad**" | acl(she, sad) |
 | "He painted the <u>model</u> **naked**" | acl(model, naked) |
+
+## advcl: adverbial clause modifier
+
+- a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement
+- Ex: temporal clause, consequence, conditional clause, purpose clause, etc.
+- MUST BE CLAUSAL, otherwise it's an `advmod` 
+
+| example | dependency(head, dependent) |
+| ----------- | ----------- |
+| “The accident <u>happened</u> as night was **falling**” |  advcl(happened, falling)   |
+| "If you **know** who did it, you should <u>tell</u> the teacher"|  advcl(tell, know) |
+| “He <u>talked</u> to him in order to **secure** the account” | advcl(talked, secure) |
+| "He was <u>upset</u> when I **talked** to him" | advcl(upset, talked)  |
