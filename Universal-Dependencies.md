@@ -7,8 +7,24 @@
 | ----------- | ----------- |
 | “He <u>says</u> that you **like** to swim”   |  ccomp(says, like)   |
 | “I am <u>certain</u> that he **did** it”     |  ccomp(certain, did) |
-| "We <u>started</u> **digging**"    |   ccomp(started, digging)      |
+| "We <u>started</u> **digging**" | ccomp(started, digging)      |
 | "The important thing <u>is</u> to **keep** calm" | ccomp(is, keep)  |
 | "The problem <u>is</u> that this has never been **tried**"  | ccomp(is, tried)  |
 
 **UD Note**: In earlier versions of SD/USD, complement clauses with nouns like *fact* or *report* were also analyzed as `ccomp` (e.g. "“I admire the <u>fact</u> that you are **honest**” [ccomp]). However, we now analyze them as `acl`. Hence, `ccomp` does not appear in nominals. This makes sense, since nominals normally do not take core arguments. 
+
+## xcomp: open clausal complement 
+
+- dependent clause of a verb or an adjective without its own subject
+- the reference of the subject is necessarily determined by an argument external to the xcomp
+- these complements are always non-finite 
+- complements (arguments of the higher verb or adjective) rather than adjuncts/modifiers
+
+| example | dependency(head, dependent) |
+| ----------- | ----------- |
+| “He says that you <u>like</u> to **swim**” |  xcomp(like, swim)   |
+| “I am <u>ready</u> to **leave**” |  xcomp(ready, leave) |
+| “Sue <u>asked</u> George to **respond** to her offer” | xcomp(asked, respond) |
+| "I <u>consider</u> him a **fool**" | xcomp(consider, fool)  |
+| "I <u>consider</u> him **honest**" | xcomp(consider, honest)  |
+| "She <u>looks</u> very **beautiful**" | xcomp(looks, beautiful)  |
