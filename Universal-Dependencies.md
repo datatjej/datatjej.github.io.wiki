@@ -28,3 +28,16 @@
 | "I <u>consider</u> him a **fool**" | xcomp(consider, fool)  |
 | "I <u>consider</u> him **honest**" | xcomp(consider, honest)  |
 | "She <u>looks</u> very **beautiful**" | xcomp(looks, beautiful)  |
+
+## acl: clausal modifier of noun (adnominal clause)
+
+- finite and non-finite clauses that modify a nominal
+
+| example | dependency(head, dependent) |
+| ----------- | ----------- |
+| “The <u>issues</u> as he **sees** them” |  acl(issues, sees)   |
+| "There are many online <u>sites</u> **offering** booking facilities"|  acl(sites, offering) |
+| “I have a <u>parkeet</u> **named** Cookie” | acl(parakeet, named) |
+| "I just want a simple <u>way</u> to **get** my discount." | acl(way, get)  |
+| "<u>She</u> entered the room **sad**" | acl(she, sad) |
+| "He painted the <u>model</u> **naked**" | acl(model, naked) |
