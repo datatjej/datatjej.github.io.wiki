@@ -74,3 +74,7 @@
 | ----------- | ----------- |
 | “Bill is <u>big</u> and **honest**” |  conj(big, honest)   |
 | "<u>Veni</u>, **vidi**, **vici**"|  conj(veni, vidi/vici) |
+
+## parataxis: parataxis
+
+-  a relation between a word (often the main predicate of a sentence) and other elements, such as a sentential parenthetical or a clause after a “:” or a “;”, placed side by side without any explicit coordination, subordination, or argument relation with the head word
