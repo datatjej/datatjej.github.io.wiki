@@ -42,6 +42,16 @@
 | "<u>She</u> entered the room **sad**" | acl(she, sad) |
 | "He painted the <u>model</u> **naked**" | acl(model, naked) |
 
+## acl:relcl: relative clause modifier
+
+- used for a relative clause modifying a noun
+- is always finite
+
+| example | dependency(head, dependent) |
+| ----------- | ----------- |
+| “I saw the <u>book</u> which you **bought**” |  acl:relcl(book, bought)   |
+| “I saw the <u>man</u> you **love**” |  acl:relcl(man, love)   |
+
 ## advcl: adverbial clause modifier
 
 - a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement
