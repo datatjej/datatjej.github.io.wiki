@@ -54,3 +54,13 @@
 | "If you **know** who did it, you should <u>tell</u> the teacher"|  advcl(tell, know) |
 | “He <u>talked</u> to him in order to **secure** the account” | advcl(talked, secure) |
 | "He was <u>upset</u> when I **talked** to him" | advcl(upset, talked)  |
+
+## conj: conjunct
+
+- the relation between two elements connected by a coordinating conjunction, such as *and*, *or*, etc. 
+- the head of the relation is the first conjunct and all the other conjuncts depend on it via the `conj` relation.
+
+| example | dependency(head, dependent) |
+| ----------- | ----------- |
+| “Bill is <u>big</u> and **honest**” |  conj(big, honest)   |
+| "<u>Veni</u>, **vidi**, **vici**"|  conj(veni, vidi/vici) |
