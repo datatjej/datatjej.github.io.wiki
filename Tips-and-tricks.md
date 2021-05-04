@@ -66,6 +66,11 @@ NB: this assumes that the "Appendices" section has a label:<br>
 ## Check which users are running what jobs on the GPU
 1. ``ps -up `nvidia-smi -q -x | grep pid | sed -e 's/<pid>//g' -e 's/<\/pid>//g' -e 's/^[[:space:]]*//'` ``
 
+## TMUX commands
+* `tmux ls` - list all your active tmux sessions
+* `tmux new -s namn_på_sessionen` - skapa en ny tmux-session med specifikt namn
+* `tmux kill-session -t namn_på_sessionen` - döda en specifik tmux-session  
+
 ## Download the Flicker30k dataset from Kaggle onto mltgpu
 
 1. Create a [virtual environment](https://datatjej.github.io/Skapa-en-virtuell-milj%C3%B6-f%C3%B6r-Python-med-conda/) for Kaggle on the mltgpu: `conda create -n kaggle_env python=3.7` (this requires you to first install conda)<br>
