@@ -68,10 +68,10 @@ NB: this assumes that the "Appendices" section has a label:<br>
 
 ## TMUX commands
 * `tmux ls` - list all your active tmux sessions
-* `tmux new -s namn_på_sessionen` - skapa en ny tmux-session med specifikt namn
-* `tmux kill-session -t namn_på_sessionen` - döda en specifik tmux-session 
+* `tmux new -s name_of_session` - create a tmux session with a specific name
+* `tmux kill-session -t name_of_session` - kill a specific tmux session
 * `Ctrl-b + d` - detach from a session (do `ctrl-b` first, then press `d`) 
-* `tmux attach-session -t namn_på_session` - reattach to session
+* `tmux attach-session -t name_of_session` - reattach to session
 
 ## Download the Flicker30k dataset from Kaggle onto mltgpu
 
