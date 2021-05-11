@@ -73,6 +73,10 @@ NB: this assumes that the "Appendices" section has a label:<br>
 * `Ctrl-b + d` - detach from a session (do `ctrl-b` first, then press `d`) 
 * `tmux attach-session -t name_of_session` - reattach to session
 
+## Manage virtual environments
+* `conda info --envs` - list all virtual environments
+* `conda remove --name name_of_environment --all` - remove a specific virtual environment
+
 ## Download the Flicker30k dataset from Kaggle onto mltgpu
 
 1. Create a [virtual environment](https://datatjej.github.io/Skapa-en-virtuell-milj%C3%B6-f%C3%B6r-Python-med-conda/) for Kaggle on the mltgpu: `conda create -n kaggle_env python=3.7` (this requires you to first install conda)<br>
