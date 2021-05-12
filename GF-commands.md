@@ -5,9 +5,8 @@
 * `l baby_N` - linearize the baby noun
 * `l Pred(This Fish) Delicious` --> linearize "this fish is delicious"
 * `gr` - generate a random sentence
-* `gr|l` - generate random sentence and linearize it
-* `-tr` - trace option
-* `gr -tr|l`
+* `gr | l` - generate random sentence and linearize it
+* `-tr` - trace option (e.g. `gr -tr | l`)
 * `-number x` - generate an x number of sentences
 * `empty` - to empty the grammar that we have imported
 * `parse "some sentence string" | l` - parse and linearize a sentence
