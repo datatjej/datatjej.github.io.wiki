@@ -1,0 +1,1 @@
+- `git reset --hard`: revert index and files to a previous commit
