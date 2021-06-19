@@ -3,9 +3,10 @@
 - `git reset --soft HEAD~1`: revert back to previous commit while preserving changes in files
 
 ## Manage branches
-- `git checkout -b <name_of_branch>` - create new branch with a specific name
-- `git branch -d <name_of_branch>` - delete branch locally
-- `git push origin --delete <name_of_branch>` - delete branch remotely
+- `git checkout -b <branch-name>` - create new branch with a specific name
+- `git push origin <branch-name>` - create branch remotely and push to it 
+- `git branch -d <branch-name>` - delete branch locally
+- `git push origin --delete <branch-name>` - delete branch remotely
 
 ## List branches
 - `git branch` - see all local git branches
