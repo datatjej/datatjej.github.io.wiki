@@ -6,16 +6,16 @@
 - Conditional Random Fields (CRF)
 
 ## Information Retrieval
-- TF-IDF
-- Vector Space Models
-- Zip's Law
+- [TF-IDF](https://datatjej.github.io/Tf-idf/)
+- [Vector Space Models](https://datatjej.github.io/Vektorrumsmodeller/)
+- [Zip's Law](https://datatjej.github.io/Ngram-och-Zipf-Mandelbrot-lagen/)
 - Latent Semantic Indexing (LSI)
 - Singular Value Decomposition (SVD)
 - Principal Component Analysis (PCA, can be viewed as a special case of SVD) 
 
 ## Statistical Machine Learning 
 - Linear Classifiers
-    - Logistic regression
+    - [Logistic regression](https://datatjej.github.io/Logistisk-regression/)
     - Naive Bayes 
 - Support vector machines (SVM)
 
