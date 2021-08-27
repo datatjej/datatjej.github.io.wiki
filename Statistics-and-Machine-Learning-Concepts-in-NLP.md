@@ -16,7 +16,7 @@
 ## Statistical Machine Learning 
 - Linear Classifiers
     - [Logistic regression](https://datatjej.github.io/Logistisk-regression/)
-    - Naive Bayes 
+    - Naive Bayes ([Bayes' Theorem](https://datatjej.github.io/Bayes-teorem/) 
 - Support vector machines (SVM)
 
 ## Neural Networks/Deep Learning
