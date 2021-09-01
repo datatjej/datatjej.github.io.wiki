@@ -13,7 +13,8 @@
 - Singular Value Decomposition (SVD)
 - Principal Component Analysis (PCA, can be viewed as a special case of SVD) 
 
-## Statistical Machine Learning 
+## Statistical Machine Learning
+- [Noisy Channel Model](https://datatjej.github.io/Noisy-channel-modellen-f%C3%B6r-stavningskontroll/) 
 - Linear Classifiers
     - [Logistic regression](https://datatjej.github.io/Logistisk-regression/)
     - Naive Bayes ([Bayes' Theorem](https://datatjej.github.io/Bayes-teorem/)) 
