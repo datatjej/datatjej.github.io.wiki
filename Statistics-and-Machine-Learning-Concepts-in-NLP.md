@@ -1,5 +1,5 @@
 ## Topic Modelling
-- Latent Semantic Analysis (LSA)
+- [Latent Semantic Analysis](https://datatjej.github.io/Latent-semantisk-analys/) (LSA)
 
 ## Sequence Labeling (e.g. for POS tagging, Named Entity Recognition...)
 - [Hidden Markov Models](https://datatjej.github.io/Markov-kedjor-och-dolda-Markov-modeller/)
