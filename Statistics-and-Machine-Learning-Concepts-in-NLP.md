@@ -9,7 +9,7 @@
 - [TF-IDF](https://datatjej.github.io/Tf-idf/)
 - [Vector Space Models](https://datatjej.github.io/Vektorrumsmodeller/)
 - [Zip's Law](https://datatjej.github.io/Ngram-och-Zipf-Mandelbrot-lagen/)
-- Latent Semantic Indexing (LSI)
+- [Latent Semantic Indexing](https://datatjej.github.io/Latent-semantisk-analys/) (LSI)
 - Singular Value Decomposition (SVD)
 - Principal Component Analysis (PCA, can be viewed as a special case of SVD) 
 
