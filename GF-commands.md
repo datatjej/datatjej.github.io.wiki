@@ -1,7 +1,7 @@
 * `gf MicroResGer.gf` (RES)
 * `i MicroLangGer.gf` (LANG)
 * `i -retain filename` (RES/LANG)
-* `P "some sentence string"` - for parsing a sentence 
+* `p "some sentence string"` - for parsing a sentence 
 * `l baby_N` - linearize the baby noun
 * `l Pred(This Fish) Delicious` --> linearize "this fish is delicious"
 * `gr` - generate a random sentence
