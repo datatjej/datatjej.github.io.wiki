@@ -23,3 +23,12 @@ Grammatical Framework (GF) trivia.
 `Category S is not in scope` <br>
 `CallStack (from HasCallStack):` <br>
 `error, called at src/compiler\GF\Command\Commands.hs:880:38 in gf-3.10-KsuFzS71LvAF6igjBc58S0:GF.Command.Commands` <br>
+
+## GF resources
+- Grammatical Framework Tutorial: https://www.grammaticalframework.org/doc/tutorial/gf-tutorial.html
+- GF Resource Grammar Tutorial: https://www.grammaticalframework.org/lib/doc/rgl-tutorial/index.html
+- YouTube videos: https://www.youtube.com/playlist?list=PL4L18Hhub0qFgLgFmzE4h-FxqemBcvWSW
+- German implementation (Universität München): https://www.cis.lmu.de/~leiss/grammaticalFramework-07/uebung.pdf
+- German Lexical Paradigms: 
+    - 2007: http://www.cse.chalmers.se/research/group/Language-technology/darcs/GF-langtech.old/lib/resource/doc/gfdoc/ParadigmsGer.html#toc2
+    - 2002: http://www.cse.chalmers.se/research/group/Language-technology/GF2/lib/resource-0.6/doc/ParadigmsGer.html
