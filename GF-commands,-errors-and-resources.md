@@ -28,6 +28,9 @@ Grammatical Framework (GF) trivia.
 - Grammatical Framework Tutorial: https://www.grammaticalframework.org/doc/tutorial/gf-tutorial.html
 - GF Resource Grammar Tutorial: https://www.grammaticalframework.org/lib/doc/rgl-tutorial/index.html
 - YouTube videos: https://www.youtube.com/playlist?list=PL4L18Hhub0qFgLgFmzE4h-FxqemBcvWSW
+- Grammatical Framework for Python programmers: https://daherb.github.io/GF-for-Python-programmers/Tutorial.html
+- Latin Morphology: http://www.cse.chalmers.se/~aarne/computationalmorphology/examples/MorphoLat.gf
+- German implementation (advanced): https://github.com/GrammaticalFramework/GF/tree/30ae1b5a5f73513ac5825ca6712186ef8afe9fd4/lib/src/german
 - German implementation (Universität München): https://www.cis.lmu.de/~leiss/grammaticalFramework-07/uebung.pdf
 - German Lexical Paradigms: 
     - 2007: http://www.cse.chalmers.se/research/group/Language-technology/darcs/GF-langtech.old/lib/resource/doc/gfdoc/ParadigmsGer.html#toc2
