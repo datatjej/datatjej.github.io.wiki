@@ -18,6 +18,6 @@
 
 ## GF errors
 - "Category S is not in scope" - you probably didn't import the MicroLang.gf (`i <MicroLang.gf>`) file in the shell properly. When this appeared for me, I had accidentaly launched the MicroRes file twice. Complete error message: <br>
-`Category S is not in scope <br>
-CallStack (from HasCallStack): <br>
-  error, called at src/compiler\GF\Command\Commands.hs:880:38 in gf-3.10-KsuFzS71LvAF6igjBc58S0:GF.Command.Commands` <br>
+`Category S is not in scope` <br>
+`CallStack (from HasCallStack):` <br>
+`error, called at src/compiler\GF\Command\Commands.hs:880:38 in gf-3.10-KsuFzS71LvAF6igjBc58S0:GF.Command.Commands` <br>
