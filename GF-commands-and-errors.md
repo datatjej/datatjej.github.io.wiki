@@ -1,3 +1,5 @@
+Grammatical Framework (GF) trivia.
+
 ## GF commands
 
 * `gf MicroResGer.gf` (RES)
