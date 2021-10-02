@@ -1,6 +1,7 @@
 ## Fix mistakes
 - `git reset --hard`: revert index and files to a previous commit
 - `git reset --soft HEAD~1`: revert back to previous commit while preserving changes in files
+- `git rm --cached <file-name>`: remove files remotely but keep them locally (add, commit and push afterwards)
 
 ## Manage branches
 - `git checkout -b <branch-name>` - create new branch with a specific name
