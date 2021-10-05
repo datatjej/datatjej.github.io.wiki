@@ -1,3 +1,5 @@
+Notation: the words in **bold** are dependents to the <u>underlined</u> words. 
+
 ## ccomp: clausal complement 
 
 - dependent clause of a verb or adjective
