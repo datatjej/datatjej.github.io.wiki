@@ -55,6 +55,6 @@ Welcome to the datatjej.github.io wiki!
 4. Go to the [Flicker image dataset page](https://www.kaggle.com/hsankesara/flickr-image-dataset) on Kaggle. Click on the three vertical dots next to "New notebook" and then "Copy API command".<br>
 5. Go to the folder where you want to download the dataset and copy-past the command.<br>
 
-## Windows Command Promt (cmd)
+## Windows Command Prompt (cmd)
 * Create empty file: `type nul > filename.txt`
 * Create empty directory: `mkdir <directoryname>`
