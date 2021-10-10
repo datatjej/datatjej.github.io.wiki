@@ -56,5 +56,5 @@ Welcome to the datatjej.github.io wiki!
 5. Go to the folder where you want to download the dataset and copy-past the command.<br>
 
 ## Windows Command Promt (cmd)
-* Create empty file: type nul > filename.txt
-* Create empty directory: mkdir <directory name>
+* Create empty file: `type nul > filename.txt`
+* Create empty directory: `mkdir <directoryname>`
