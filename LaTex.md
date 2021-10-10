@@ -1,4 +1,3 @@
-## LaTeX cheat sheet
 * For *cursive text*: `\textit{}`
 * For *emphasized text*: `\emph{}`
 * For **bold text**: `\textbf{}`
