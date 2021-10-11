@@ -31,7 +31,7 @@ Welcome to the datatjej.github.io wiki!
 * List hidden files with the -a flag: `ls -a` 
 * Add paths:
 1. Open `.bashrc` with e.g. vim: `vi .bashsrc` 
-2. Add: `export <PATH_NAME_IN_CAPITAL_LETTERS>=<complete file path including (/mnt/c/Users...), no quotation marks>` (E.g. export `HOME=/mnt/c/Users/user_name/`. When accessing the path later, use a `$` sign, i.e. `cd $HOME`.)
+2. Add: `export <PATH_NAME_IN_CAPITAL_LETTERS>=<complete file path>` (E.g. export `HOME=/mnt/c/Users/user_name/`. When accessing the path later, use a `$` sign, i.e. `cd $HOME`.)
 
 ## Check GPU usage continuously
 1. `nvidia-smi -l 1`
