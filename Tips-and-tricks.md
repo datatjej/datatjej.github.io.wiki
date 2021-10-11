@@ -58,3 +58,4 @@ Welcome to the datatjej.github.io wiki!
 ## Windows Command Prompt (cmd)
 * Create empty file: `type nul > filename.txt`
 * Create empty directory: `mkdir <directoryname>`
+* List files and directories: `dir`
