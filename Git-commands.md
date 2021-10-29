@@ -9,8 +9,7 @@
 - `git branch -d <branch-name>` - delete branch locally
 - `git push origin -d <branch-name>` - delete branch remotely
 
-## Fetch remote branch
-- List remote branches: `git branch -r`
+## Track remote branch
 - Create and checkout a local branch tracking a remote branch: `git checkout --track origin/<remote_branch>`
 
 ## List branches
