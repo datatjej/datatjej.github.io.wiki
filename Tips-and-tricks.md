@@ -33,6 +33,9 @@ Welcome to the datatjej.github.io wiki!
 * Add paths:
 1. Open `.bashrc` with e.g. vim: `vi .bashsrc` 
 2. Add: `export <PATH_NAME_IN_CAPITAL_LETTERS>=<complete file path>` (E.g. `export HOME=/mnt/c/Users/user_name/`. When accessing the path later, use a `$` sign, i.e. `cd $HOME`.)
+* List available wifi connections (and get UUID): `nmlci c`
+* Connect to wifi: `nmcli c up uuid af2acdb9-6d3c-4225-9ba4-a357aecca157 passwd-file passwd`
+* Create password file for wifi containing only this line: `wifi.psk:<password string without quotation marks>`
 
 ## Check GPU usage continuously
 1. `nvidia-smi -l 1`
