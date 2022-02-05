@@ -10,6 +10,7 @@
 * Check Gateway address: `netstat -r`
 * Check no of CPUs: `lscpu`
 * Check hardware specs: `sudo lshw -short` 
+* Check disk space:  `df -H`
 
 ## Memory and Disk Usage
 * Check total physical memory (RAM):  `grep MemTotal /proc/meminfo` (or more detailed, in KB: `free`)
