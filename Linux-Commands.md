@@ -5,7 +5,7 @@
 
 ## General System Info
 * Check Linux distribution: `hostnamectl`
-* Check total physical memory:  `grep MemTotal /proc/meminfo` 
+* Check total physical memory:  `grep MemTotal /proc/meminfo` (or more detailed: `free`)
 * Check the IP address and subnet mask: `ifconfig` (IP:  inet addr, subnet: Mask)
 * Check Gateway address: `netstat -r`
 * Check no of CPUs: `lscpu`
