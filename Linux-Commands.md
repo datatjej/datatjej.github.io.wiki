@@ -9,6 +9,7 @@
 * Check the IP address and subnet mask: `ifconfig` (IP:  inet addr, subnet: Mask)
 * Check Gateway address: `netstat -r`
 * Check no of CPUs: `lscpu`
+* Check hardware specs: `sudo lshw -short` 
 
 ## Memory and Disk Usage
 * Check total physical memory (RAM):  `grep MemTotal /proc/meminfo` (or more detailed, in KB: `free`)
