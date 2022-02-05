@@ -11,7 +11,7 @@
 * Check no of CPUs: `lscpu`
 
 ## Memory and Disk Usage
-* Check total physical memory:  `grep MemTotal /proc/meminfo` 
+* Check total physical memory (RAM):  `grep MemTotal /proc/meminfo` (or more detailed, in KB: `free`)
 * Check size of directories: `du -h --max-depth=1`
 * Empty the trash:
 1. `cd .local/share/Trash/files`
