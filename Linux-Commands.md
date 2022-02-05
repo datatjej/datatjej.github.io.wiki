@@ -5,6 +5,7 @@
 
 ## General System Info
 * Check Linux distribution: `hostnamectl`
+* Check DNS addresses: `cat /etc/resolv.conf`
 
 ## Memory and Disk Usage
 * Check total physical memory:  `grep MemTotal /proc/meminfo` 
