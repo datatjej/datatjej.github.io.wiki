@@ -19,24 +19,6 @@ Welcome to the datatjej.github.io wiki!
 ## Vim
 * save and quit: `esc` + `:x` 
 
-## Ubuntu terminal shortcuts
-* Check size of directories: `du -h --max-depth=1`
-* Empty the trash:
-1. `cd .local/share/Trash/files`
-2. `rm -rf *`  
-* Use `grep -R "some_string" *` to find all files in a directory containing some string.
-* Count occurences of char "ö": `tr -cd "ö" < <file> | wc -c`
-* Use forward slash `/`to **search for a string** after opening a file with vim (`vi`).
-* Check Linux distribution: `hostnamectl`
-* Check Ubuntu version of Windows Subsystem for Linux: `lsb_release -d`
-* List hidden files with the -a flag: `ls -a` 
-* Add paths:
-1. Open `.bashrc` with e.g. vim: `vi .bashsrc` 
-2. Add: `export <PATH_NAME_IN_CAPITAL_LETTERS>=<complete file path>` (E.g. `export HOME=/mnt/c/Users/user_name/`. When accessing the path later, use a `$` sign, i.e. `cd $HOME`.)
-* List available wifi connections (and get UUID): `nmlci c`
-* Connect to wifi: `nmcli c up uuid <uuid for wifi from previous command> passwd-file <name of password file>`
-* Create password file for wifi containing only this line: `wifi.psk:<password string without quotation marks>`
-
 ## Check GPU usage continuously
 1. `nvidia-smi -l 1`
 
