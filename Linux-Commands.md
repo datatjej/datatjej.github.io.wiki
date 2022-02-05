@@ -1,0 +1,26 @@
+## Bashrc and Shortcut Paths
+* Add paths:
+1. Open `.bashrc` with e.g. vim: `vi .bashsrc` 
+2. Add: `export <PATH_NAME_IN_CAPITAL_LETTERS>=<complete file path>` (E.g. `export HOME=/mnt/c/Users/user_name/`. When accessing the path later, use a `$` sign, i.e. `cd $HOME`.)
+
+## General System Info
+* Check Linux distribution: `hostnamectl`
+
+## Memory and Disk Usage
+* Check total physical memory:  `grep MemTotal /proc/meminfo` 
+* Check size of directories: `du -h --max-depth=1`
+* Empty the trash:
+1. `cd .local/share/Trash/files`
+2. `rm -rf *` 
+
+## Search
+* Find all files in a directory containing some string: `grep -R <"some string"> *`
+* Count occurences of char "ö": `tr -cd "ö" < <file> | wc -c`
+* Search for string in file opened with vim: `/<some string>`
+* Check Ubuntu version of Windows Subsystem for Linux: `lsb_release -d`
+* List hidden files with the -a flag: `ls -a` 
+
+## Wifi
+* List available wifi connections (and get UUID): `nmlci c`
+* Connect to wifi: `nmcli c up uuid <uuid for wifi from previous command> passwd-file <name of password file>`
+* Create password file for wifi containing only this line: `wifi.psk:<password string without quotation marks>`
