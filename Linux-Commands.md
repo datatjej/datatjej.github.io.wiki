@@ -8,6 +8,7 @@
 * Check total physical memory:  `grep MemTotal /proc/meminfo` 
 * Check the IP address and subnet mask: `ifconfig` (IP:  inet addr, subnet: Mask)
 * Check Gateway address: `netstat -r`
+* Check no of CPUs: `lscpu`
 
 ## Memory and Disk Usage
 * Check total physical memory:  `grep MemTotal /proc/meminfo` 
