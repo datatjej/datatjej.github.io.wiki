@@ -5,7 +5,9 @@
 
 ## General System Info
 * Check Linux distribution: `hostnamectl`
-* Check DNS addresses: `cat /etc/resolv.conf`
+* Check total physical memory:  `grep MemTotal /proc/meminfo` 
+* Check the IP address and subnet mask: `ifconfig` (IP:  inet addr, subnet: Mask)
+* Check Gateway address: `netstat -r`
 
 ## Memory and Disk Usage
 * Check total physical memory:  `grep MemTotal /proc/meminfo` 
