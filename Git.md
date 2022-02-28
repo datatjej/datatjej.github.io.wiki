@@ -16,3 +16,6 @@
 - `git branch` - see all local git branches
 - `git branch -r` - see all remote branches
 - `git branch -a` - see all local and remote branches
+
+## Tags
+- `git checkout tags/<tag> -b <branch>` - checkout a Git tag
