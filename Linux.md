@@ -30,3 +30,6 @@
 * List available wifi connections (and get UUID): `nmlci c`
 * Connect to wifi: `nmcli c up uuid <uuid for wifi from previous command> passwd-file <name of password file>`
 * Create password file for wifi containing only this line: `wifi.psk:<password string without quotation marks>`
+
+## Line endings
+- Change Windows (DOS) line endings to Unix-style line endings: `dos2unix <file>` 
