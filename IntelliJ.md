@@ -1,1 +1,2 @@
 - `ctrl + b` (on method, class, variable name) - show original definition
+- `sout + enter` - shortcut to write `System.out.println()` 
