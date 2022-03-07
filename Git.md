@@ -21,4 +21,4 @@
 - `git checkout tags/<tag> -b <branch>` - checkout a Git tag
 
 ## Credentials
-- `git config --list` - lista användarnamn, mejladdress etc. 
+- `git config --list` - list user name, email address etc. 
