@@ -19,3 +19,6 @@
 
 ## Tags
 - `git checkout tags/<tag> -b <branch>` - checkout a Git tag
+
+## Credentials
+- `git config --list` - lista användarnamn, mejladdress etc. 
