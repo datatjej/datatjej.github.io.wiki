@@ -1,2 +1,3 @@
-- `ctrl + b` (on method, class, variable name) - show original definition
-- `sout + enter` - shortcut to write `System.out.println()` 
+- `Ctrl + b` (on method, class, variable name) - show original definition
+- `sout + Enter` - shortcut to write `System.out.println()` 
+- `Shift` 2x - search in the whole project
