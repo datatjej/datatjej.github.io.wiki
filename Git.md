@@ -22,3 +22,7 @@
 
 ## Credentials
 - `git config --list` - list user name, email address etc. 
+
+## Line endings
+- `git config --list` - view current Git settings
+- `git config --global core.autocrlf [true|false|input]`
