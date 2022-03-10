@@ -24,5 +24,6 @@
 - `git config --list` - list user name, email address etc. 
 
 ## Line endings
-- `git config --list` - view current Git settings
-- `git config --global core.autocrlf [true|false|input]`
+- `git config --list` - view current Git settings.
+- `git config --global core.autocrlf input` - use original line endings ([more info](https://stackoverflow.com/questions/3206843/how-line-ending-conversions-work-with-git-core-autocrlf-between-different-operat)).
+
