@@ -1,6 +1,10 @@
 ## GET
+- All indices (only works in Kibana): `GET _cat/indices` 
 - Mapping of index: `GET <index>/_mapping`
 - Asteriks search: `GET <index>/_search?track_total_hits=true } "query": { "match_all": { }}}`
+
+## DELETE
+- Delete an index: `DELETE /<index>` 
 
 ## Update mapping
 1) Create a new index with the desired mapping
