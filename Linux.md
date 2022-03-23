@@ -19,6 +19,10 @@
 1. `cd .local/share/Trash/files`
 2. `rm -rf *` 
 
+## Read files (e.g. logs)
+* `less <file>`
+* `tail -f <file>`
+
 ## Search
 * Find all files in a directory containing some string: `grep -R <"some string"> *`
 * Count occurences of char "ö": `tr -cd "ö" < <file> | wc -c`
