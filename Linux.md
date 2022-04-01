@@ -25,6 +25,10 @@
 * Rename file (without losing contents) - `mv <current_file_name> <new_file_name>`
 * Empty contents of file: `> <file>` 
 
+## Manage processes and services
+* `sudo systemctl list-units --type=service`
+* `ps aux | more`
+
 ## Search
 * Find all files in a directory containing some string: `grep -R <"some string"> *`
 * Count occurences of char "ö": `tr -cd "ö" < <file> | wc -c`
