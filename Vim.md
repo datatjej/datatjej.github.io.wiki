@@ -1,1 +1,1 @@
-* vimdiff <fil_1> <fil_2> - will show diff in a colorful manner
+* `vimdiff <fil_1> <fil_2>` - will show diff in a colorful manner
