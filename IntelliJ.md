@@ -1,3 +1,4 @@
 - `Ctrl + b` (on method, class, variable name) - show original definition
+- `Ctrl + d` (on any line) - duplicate the line below
 - `sout + Enter` - shortcut to write `System.out.println()` 
 - `Shift + Shift` (press Shift twice) - search in the whole project
