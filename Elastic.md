@@ -10,3 +10,24 @@
 1) Create a new index with the desired mapping
 2) Re-index the data from your old index to the new index
 3) Remove the old index
+
+## Search in two fields
+GET /_search
+{
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "match": {
+            "<1st_field_name>": "value_1"
+          }
+        },
+        {
+          "match": {
+            "<2nd_field_name>": "value_2"
+          }
+        }
+      ]
+    }
+  }
+}
