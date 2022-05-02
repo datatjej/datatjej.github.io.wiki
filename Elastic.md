@@ -1,5 +1,6 @@
 ## GET
-- All indices (only works in Kibana): `GET _cat/indices` 
+- All indices: `GET _cat/indices`
+- All aliases:   
 - Mapping of index: `GET <index>/_mapping`
 - Asteriks search: `GET <index>/_search?track_total_hits=true } "query": { "match_all": { }}}`
 
