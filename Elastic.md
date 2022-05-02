@@ -12,7 +12,7 @@
 3) Remove the old index
 
 ## Search in two fields
-GET /_search
+`GET /_search
 {
   "query": {
     "bool": {
@@ -30,4 +30,4 @@ GET /_search
       ]
     }
   }
-}
+}`
