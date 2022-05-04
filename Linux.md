@@ -3,6 +3,9 @@
 1. Open `.bashrc` with e.g. vim: `vi .bashsrc` 
 2. Add: `export <PATH_NAME_IN_CAPITAL_LETTERS>=<complete file path>` (E.g. `export HOME=/mnt/c/Users/user_name/`. When accessing the path later, use a `$` sign, i.e. `cd $HOME`.)
 
+## Cron
+* `crontab -l` - list all scheduled cron jobs
+
 ## General System Info
 * Check Linux distribution: `hostnamectl`
 * Check total physical memory:  `grep MemTotal /proc/meminfo` (or more detailed: `free`)
