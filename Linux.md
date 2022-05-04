@@ -5,6 +5,7 @@
 
 ## Cron
 * `crontab -l` - list all scheduled cron jobs
+* `crontab -e` - edit the current crontab, using the editor specified in the environment variable VISUAL or EDITOR
 
 ## General System Info
 * Check Linux distribution: `hostnamectl`
