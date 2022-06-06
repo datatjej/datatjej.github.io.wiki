@@ -24,6 +24,10 @@
 2. `rm -rf *` 
 
 ## Manage files (e.g. logs)
+* `ll` - alias for `ls -l` (see below)
+* `ls` - list name of all non-hidden files and folders
+* `ls -a` - list both hidden and non-hidden files
+* `ls -l` - long list format:  file permissions, the number of links, owner name, owner group, file size, time of last modification, and the file or directory name
 * `ls -n, `--numeric-uid-gid` - list uid (Linux user id) and gid (Linux group id) for files and folders 
 * `less <file>` - read contents of file one page at a time (enter `G` to go to the bottom)
 * `tail -f <file>` - read last 10 lines of file and wait for additional lines to be appnded (`-f` flag)
