@@ -44,7 +44,6 @@
 * Count occurences of char "ö": `tr -cd "ö" < <file> | wc -c`
 * Search for string in file opened with vim: `/<some string>`
 * Check Ubuntu version of Windows Subsystem for Linux: `lsb_release -d`
-* List hidden files with the -a flag: `ls -a` 
 
 ## Wifi
 * List available wifi connections (and get UUID): `nmlci c`
