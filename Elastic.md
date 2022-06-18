@@ -3,7 +3,7 @@
 - All aliases:   
 - Mapping of index: `GET <index>/_mapping`
 - Asteriks search: `GET <index>/_search?track_total_hits=true } "query": { "match_all": { }}}`
-- Match query: `GET books/_search{  "query": {"match": {      "author": "darwin"    }  }}`
+- Match query (uses OR logic for multiword queries, this can be changed by setting: `"operator": "and"`): `GET books/_search{  "query": {"match": {      "author": "darwin"    }  }}`
 
 ## DELETE
 - Delete an index: `DELETE /<index>` 
