@@ -4,6 +4,7 @@
 - Mapping of index: `GET <index>/_mapping`
 - Asteriks search: `GET <index>/_search?track_total_hits=true } "query": { "match_all": { }}}`
 - Match query (uses OR logic for multiword queries, this can be changed by setting: `"operator": "and"`): `GET books/_search{  "query": {"match": {      "author": "darwin"    }  }}`
+- When OR or AND is too strict, use `minimum_should_match`: `GET blogs/_search{  "query": {    "match": {      "content": {        "query": "ingest node logstash",        "minimum_should_match": 2      }    }  }}`
 
 ## DELETE
 - Delete an index: `DELETE /<index>` 
