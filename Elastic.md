@@ -5,7 +5,16 @@
 - Asteriks search: `GET <index>/_search?track_total_hits=true } "query": { "match_all": { }}}`
 - Match query (uses OR logic for multiword queries, this can be changed by setting: `"operator": "and"`): `GET books/_search{  "query": {"match": {      "author": "darwin"    }  }}`
 - When OR or AND is too wide/strict, use `minimum_should_match` to define how many of the terms need to match: `GET books/_search{  "query": {    "match": {      "content": {        "query": "love peace understanding",        "minimum_should_match": 2      }    }  }}`
-- Use `match_phrase` query when order of the words matter: `GET my_index/_search{  "query": {"match_phrase": {      "<field>": "<phrase>"    }  }}`
+- Use `match_phrase` query when order of the words matter (optionally, use `slop` parameter to specify how far apart the words are allowed to be): `GET my_index/_search{  "query": {"match_phrase": {      "<field>": "<phrase>"    }  }}`
+- Use `multi_match` when querying several fields (the best-scoring field is used in `_score`): `GET /_search
+{
+  "query": {
+    "multi_match" : {
+      "query":    "Will Smith",
+      "fields": [ "title", "*_name" ] 
+    }
+  }
+}` 
 
 ## DELETE
 - Delete an index: `DELETE /<index>` 
