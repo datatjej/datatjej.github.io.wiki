@@ -41,6 +41,7 @@
 
 ## Search
 * Find all files in a directory containing some string: `grep -R <"some string"> *`
+* Find lines NOT containing some string: `grep -v <"some string">`
 * Count occurences of char "ö": `tr -cd "ö" < <file> | wc -c`
 * Search for string in file opened with vim: `/<some string>`
 * Check Ubuntu version of Windows Subsystem for Linux: `lsb_release -d`
