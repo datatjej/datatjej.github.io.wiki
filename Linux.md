@@ -52,7 +52,7 @@
 `Host <shortcut name>` <br>
 `HostName <DNS address>` <br>
 `User <user name that goes before @>` <br>
-`Port`<port number if needed>` <br>
+`Port <port number if needed>` <br>
 2. Set up [ssh key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) locally.
 3. Copy the public key to the remote server: `ssh-copy-id <username>@<dns-address>`
 
