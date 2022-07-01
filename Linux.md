@@ -48,7 +48,7 @@
 
 ## SSH shortcut
 *Instructions for how to set up an SSH shortcut that allows you to write e.g. `ssh server12` and nothing else.*
-1. Edit `.ssh/config` and add:
+1. Edit `.ssh/config` and add:<br>
 `Host <shortcut name>` <br>
 `HostName <DNS address>` <br>
 `User <user name that goes before @>` <br>
