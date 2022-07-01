@@ -46,6 +46,16 @@
 * Search for string in file opened with vim: `/<some string>`
 * Check Ubuntu version of Windows Subsystem for Linux: `lsb_release -d`
 
+## SSH shortcut
+*Instructions for how to set up an SSH shortcut that allows you to write e.g. `ssh server12` and nothing else.*
+1. Edit `.ssh/config` and add:
+`Host <shortcut name>` <br>
+`HostName <DNS address>` <br>
+`User <user name that goes before @>` <br>
+`Port`<port number if needed>` <br>
+2. Set up [ssh key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) locally.
+3. Copy the public key to the remote server: `ssh-copy-id <username>@<dns-address>`
+
 ## Wifi
 * List available wifi connections (and get UUID): `nmlci c`
 * Connect to wifi: `nmcli c up uuid <uuid for wifi from previous command> passwd-file <name of password file>`
