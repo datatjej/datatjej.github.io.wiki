@@ -2,6 +2,7 @@
 - All indices: `GET _cat/indices`
 - All aliases: `GET _cat/aliases`
 - All index templates: `GET /_template` or `GET /_index_template`
+- Cluster stats (no of nodes etc.): `GET _cluster/stats`
 - Mapping of an index: `GET <index>/_mapping`
 - Asteriks search: `GET <index>/_search?track_total_hits=true } "query": { "match_all": { }}}`
 - Match query (uses OR logic for multiword queries, this can be changed by setting: `"operator": "and"`): `GET books/_search{  "query": {"match": {      "author": "darwin"    }  }}`
