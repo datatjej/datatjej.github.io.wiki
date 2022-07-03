@@ -4,6 +4,8 @@
 - All index templates: `GET /_template` or `GET /_index_template`
 - Cluster stats (no of nodes etc.): `GET _cluster/stats`
 - Mapping of an index: `GET <index>/_mapping`
+
+## GET (search) 
 - Asteriks search: `GET <index>/_search?track_total_hits=true } "query": { "match_all": { }}}`
 - Match query (uses OR logic for multiword queries, this can be changed by setting: `"operator": "and"`): `GET books/_search{  "query": {"match": {      "author": "darwin"    }  }}`
 - When OR or AND is too wide/strict, use `minimum_should_match` to define how many of the terms need to match: `GET books/_search{  "query": {    "match": {      "content": {        "query": "love peace understanding",        "minimum_should_match": 2      }    }  }}`
