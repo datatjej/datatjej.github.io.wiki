@@ -12,6 +12,9 @@
 - Use `match_phrase` query when order of the words matter (optionally, use `slop` parameter to specify how far apart the words are allowed to be): `GET my_index/_search{  "query": {"match_phrase": {      "<field>": "<phrase>"    }  }}`
 - Use `multi_match` when querying several fields (the best-scoring field is used in `_score`): `GET /_search
 {
+
+## Forcemerge
+- force merge should only be called on an index after you have finished writing to it, 
   "query": {
     "multi_match" : {
       "query":    "Will Smith",
