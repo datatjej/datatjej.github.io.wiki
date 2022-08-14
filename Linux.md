@@ -64,3 +64,6 @@
 
 ## Line endings
 - Change Windows (DOS) line endings to Unix-style line endings: `dos2unix <file>` 
+
+## [SELinux](https://www.redhat.com/en/topics/linux/what-is-selinux)
+- If there are errors in `/var/log/messages` (e.g. "<file> does not exist"), it might be that SELinux is blocking it:))) 
