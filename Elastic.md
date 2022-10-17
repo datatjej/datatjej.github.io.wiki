@@ -1,5 +1,6 @@
 ## GET
 - All indices: `GET _cat/indices`
+- All indices (sorted by name): `GET _cat/indices?s=index`
 - All aliases: `GET _cat/aliases`
 - All index templates: `GET /_template` or `GET /_index_template`
 - Cluster stats (no of nodes etc.): `GET _cluster/stats`
