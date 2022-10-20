@@ -32,6 +32,7 @@
 * `ls -n`, `--numeric-uid-gid` - list uid (Linux user id) and gid (Linux group id) for files and folders 
 * `less <file>` - read contents of file one page at a time (enter `G` to go to the bottom)
 * `tail -f <file>` - read last 10 lines of file and wait for additional lines to be appnded (`-f` flag)
+* `wc -l <file>` - count the number of lines in a file
 * Rename file (without losing contents) - `mv <current_file_name> <new_file_name>`
 * Empty contents of file: `> <file>` 
 
