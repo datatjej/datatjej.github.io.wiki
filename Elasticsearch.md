@@ -66,3 +66,6 @@
 - however: good for fields that are rarely queried 
 - all fields which support doc values have them enabled by default
 - if you are sure that you don’t need to sort or aggregate on a field, or access the field value from a script, you can disable doc values in order to save disk space
+
+## _source field
+- contains the original JSON document body that was passed at index time
