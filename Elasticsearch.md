@@ -69,3 +69,4 @@
 
 ## _source field
 - contains the original JSON document body that was passed at index time
+- The _source field itself is not indexed (and thus is not searchable), but it is stored so that it can be returned when executing fetch requests, like [get](https://www.elastic.co/guide/en/elasticsearch/reference/8.5/docs-get.html) or [search](https://www.elastic.co/guide/en/elasticsearch/reference/8.5/search-search.html).
