@@ -57,7 +57,7 @@
 - Painless script - a simple, secure scripting language designed specifically for use with Elasticsearch
 - Mustasche - a "logic-less" scripting language (no if/else, no for loops) used for search templates in Elasticsearch
 
-## Doc values 
+## doc values 
 - on-disk data structure, built at document index time, which makes sorting, aggregations and access to field values in scripts possible
 - stores the same values as the _source but in a column-oriented fashion that is way more efficient for sorting and aggregation
 - doc values are supported on almost all field types, with the notable exception of text and annotated_text fields.
