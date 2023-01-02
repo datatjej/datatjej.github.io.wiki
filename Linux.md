@@ -15,11 +15,11 @@
 * Check Gateway address: `netstat -r`
 * Check no of CPUs: `lscpu`
 * Check hardware specs: `sudo lshw -short` 
-* Check disk space:  `df -H`
 
 ## Memory and Disk Usage
+* Check disk space of file system:  `df -H`
 * Check total physical memory (RAM):  `grep MemTotal /proc/meminfo` (or more detailed, in KB: `free`)
-* Check size of directories: `du -h --max-depth=1`
+* Check size of files and directories: `du -h --max-depth=1`
 * Empty the trash:
 1. `cd .local/share/Trash/files`
 2. `rm -rf *` 
