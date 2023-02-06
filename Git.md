@@ -1,5 +1,5 @@
 ## Aliases
-- `git config --global alias.<alias> "<command without git prefix>"` (e.g. `git config --global alias.co "checkout"`)
+- `git config --global alias.<alias> "<command without git prefix>"` /br (e.g. `git config --global alias.co "checkout"`)
 
 ## Fix mistakes
 - `git reset --hard`: revert index and files to a previous commit
