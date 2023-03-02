@@ -42,6 +42,9 @@
 * `sudo systemctl list-units --type=service`
 * `ps aux | more`
 
+## Manage users
+* `sudo cat /etc/shadow | grep <user>` - to check if a user has a password set up or not (*, ! or empty string after the user name indicates that no password has been set up)
+
 ## Search
 * Find all files in a directory containing some string: `grep -R <"some string"> *`
 * Find lines NOT containing some string: `grep -v <"some string">`
