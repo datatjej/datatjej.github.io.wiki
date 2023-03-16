@@ -41,6 +41,7 @@
 ## Manage processes and services
 * `sudo systemctl list-units --type=service`
 * `ps aux | more`
+* Get system log from services (incl. failures to start them): `sudo journalctl -u <service>`
 
 ## Manage users
 * `sudo cat /etc/shadow | grep <user>` - to check if a user has a password set up or not (*, ! or empty string after the user name indicates that no password has been set up)
@@ -62,6 +63,10 @@
 `IdentityFile <path to private ssh key>` 
 2. Set up [ssh key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) locally.
 3. Copy the public key to the remote server: `ssh-copy-id <username>@<dns-address>`
+
+## User management
+- Check which users exist: `cat /etc/passwd`
+- Switch user: `su <user>`
 
 ## Wifi
 * List available wifi connections (and get UUID): `nmlci c`
