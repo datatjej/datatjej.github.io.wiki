@@ -6,4 +6,6 @@
 
 ## Mongodump
 Run the following command independently from the mongo shell: <br>
-- `mongodump --db <database_name> --collection <collection_name>` - make mongodump (e.g. `mongodump --db indexsvc --collection contacts_doc`)
+- `mongodump --db <db_name> --collection <collection_name>` - make mongodump (e.g. `mongodump --db indexsvc --collection contacts_doc`)
+This creates a bson file in a `dump/<db_name>/` folder. Bson (binary javascript object notation) is a binary-encoded serialization of JSON documents. To import the bson backup file to a new mongodb instance, run the following command:
+- `mongorestore --db <db_name> <path_to_bson_file>`
