@@ -4,3 +4,6 @@
 ## Run a `docker-compose.yml` file
 - `docker-compose up` (if compose file is called `docker-compose.yaml`)
 - `docker-compose -f <compose file> up` (if compose file is called something other than `docker-compose.yaml`)
+
+## Build your images
+- `docker compose build`
