@@ -31,7 +31,7 @@
 * `ls -l` - long list format:  file permissions, the number of links, owner name, owner group, file size, time of last modification, and the file or directory name
 * `ls -n`, `--numeric-uid-gid` - list uid (Linux user id) and gid (Linux group id) for files and folders 
 * `less <file>` - read contents of file one page at a time (enter `G` to go to the bottom)
-* `zcat <log_in_gz_format> | less` to search in compressed log file, and then `/<start_of_date_string>` to find events connect to a specific day.
+* `zcat <log_in_gz_format> | less` to search in compressed log file, and then `/<start_of_date_string>` (e.g. `/2023-09-06T12:` to find log events happening on Sep 6th at 12 pm).  
 * `tail -f <file>` - read last 10 lines of file and wait for additional lines to be appnded (`-f` flag)
 * `wc -l <file>` - count the number of lines in a file
 * Change file owner: `chown <owner> <file>` (first log in as root)
