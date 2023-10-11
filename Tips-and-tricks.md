@@ -34,7 +34,7 @@ Welcome to the datatjej.github.io wiki!
 
 ## Manage virtual environments
 * `conda info --envs` - list all virtual environments
-* `conda list -n <name_of_env>` - l
+* `conda list -n <name_of_env>` - list installed packages
 * `source activate <name_of_environment>` - activate an environment 
 * `conda remove --name name_of_environment --all` - remove a specific virtual environment
 
