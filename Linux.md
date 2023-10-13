@@ -34,6 +34,7 @@
 * `zcat <log_in_gz_format> | less` to search in compressed log file, and then `/<start_of_date_string>` (e.g. `/2023-09-06T12:` to find log events happening on Sep 6th at 12 pm).  
 * `tail -f <file>` - read last 10 lines of file and wait for additional lines to be appnded (`-f` flag)
 * `wc -l <file>` - count the number of lines in a file
+* `ls | wc -l` - count the number of files in current folder
 * Change file owner: `chown <owner> <file>` (first log in as root)
 * Change directory owner recursively `chown -R <owner> <dir>`
 * Rename file (without losing contents) - `mv <current_file_name> <new_file_name>`
