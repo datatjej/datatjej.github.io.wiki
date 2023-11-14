@@ -1,4 +1,5 @@
 - `Ctrl + B` (on method, class, variable name) - show original definition
 - `Ctrl + D` (on any line) - duplicate the line and place it below
+- `Ctrl + Shift + A` - show Actions, then search for `sortLines` (after having marked the code lines you want to sort alphabetically)
 - `sout + Enter` - shortcut to write `System.out.println()` 
 - `Shift + Shift` (press Shift twice) - search in the whole project
