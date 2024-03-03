@@ -71,3 +71,8 @@
 - contains the original JSON document body that was passed at index time
 - The _source field itself is not indexed (and thus is not searchable), but it is stored so that it can be returned when executing fetch requests, like [get](https://www.elastic.co/guide/en/elasticsearch/reference/8.5/docs-get.html) or [search](https://www.elastic.co/guide/en/elasticsearch/reference/8.5/search-search.html).
 - though very handy to have around, the source field takes up a significant amount of space on disk
+
+## Query
+- `match` query: Returns documents that match a provided text, number, date or boolean value. The provided text is analyzed before matching.
+- `multi-match` query: Builds on the match query to allow multi-field queries.
+- `best_fields` (`multi-match` type): is most useful when you are searching for multiple words best found in the same field. For instance “brown fox” in a single field is more meaningful than “brown” in one field and “fox” in the other.
