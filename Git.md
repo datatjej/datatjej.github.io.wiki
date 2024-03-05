@@ -30,3 +30,4 @@
 - `git config --list` - view current Git settings.
 - `git config --global core.autocrlf input` - use original line endings ([more info](https://stackoverflow.com/questions/3206843/how-line-ending-conversions-work-with-git-core-autocrlf-between-different-operat)).
 
+## Remove merged feature branches (locally)
