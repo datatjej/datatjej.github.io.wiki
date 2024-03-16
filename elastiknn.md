@@ -12,6 +12,7 @@
 4. Return the top re-ranked candidates.
 
 ## Parameters
+- `candidates`: Controls the number of exact similarity computations. The number of candidates is generally larger than the number of results that will be returned, but much smaller than the total index. For example, to find 10 results from an index of 1 million vectors, we might reasonably find and re-rank 1000 candidates. Obviously, as the number of candidates increases, the results improve at the cost of query time.
 - `L`: The number of hash tables. Generally, increasing this value increases recall.
 - `k`: The number of hash functions combined to form a single hash value. Generally, increasing this value increases precision.
 
