@@ -5,7 +5,11 @@
 - `Jaccard similarity coefficient`: A statistic used for gauging the similarity and diversity of sample sets.
 
 ## Models
-- `lsh` (*locality-sensitive hashing*): A fuzzy hashing technique that hashes similar input items into the same "buckets" with high probability. Since similar items end up in the same buckets, this technique can be used for data clustering and nearest neighbor search.
+- `lsh` (*locality-sensitive hashing*): A fuzzy hashing technique that hashes similar input items into the same "buckets" with high probability. Since similar items end up in the same buckets, this technique can be used for data clustering and nearest neighbor search. Steps:
+1. Hash the query vector.
+2. Find the indexed vectors having the most hashes in common with the query vector. These are typically called the candidates.
+3. Re-rank them by computing exact similarity of the query vector vs. each candidate.
+4. Return the top re-ranked candidates.
 
 ## Parameters
 - `L`: The number of hash tables. Generally, increasing this value increases recall.
