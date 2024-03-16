@@ -10,3 +10,10 @@
 ## Parameters
 - `L`: The number of hash tables. Generally, increasing this value increases recall.
 - `k`: The number of hash functions combined to form a single hash value. Generally, increasing this value increases precision.
+
+## Similarity functions
+- `L1`
+- `L2`
+- `Cosine`
+- `Jaccard`
+- `Hamming`
