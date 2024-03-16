@@ -73,6 +73,7 @@
 - though very handy to have around, the source field takes up a significant amount of space on disk
 
 ## Query
+- `function_score` query: allows you to modify the score of documents that are retrieved by a query. This can be useful if, for example, a score function is computationally expensive and it is sufficient to compute the score on a filtered set of documents.
 - `match` query: Returns documents that match a provided text, number, date or boolean value. The provided text is analyzed before matching.
 - `multi-match` query: Builds on the match query to allow multi-field queries.
 - `best_fields` (`multi-match` type): is most useful when you are searching for multiple words best found in the same field. For instance “brown fox” in - `cross_fields` (`multi-match` type): Useful with structured documents where multiple fields should match. For instance, when querying the first_name and last_name fields for “Will Smith”, the best match is likely to have “Will” in one field and “Smith” in the other. (To get around not having to use this query type, you could index the full name in a single field.)
