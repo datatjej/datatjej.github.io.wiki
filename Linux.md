@@ -46,7 +46,7 @@
 * `ps aux | more`
 * Get system log from services (incl. failures to start them): `sudo journalctl -u <service>`
 
-## Manage users
+## Manage users and groups
 * `sudo cat /etc/shadow | grep <user>` - to check if a user has a password set up or not (*, ! or empty string after the user name indicates that no password has been set up)
 * `cat /etc/group` - view groups
 
