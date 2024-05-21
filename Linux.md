@@ -48,6 +48,7 @@
 
 ## Manage users
 * `sudo cat /etc/shadow | grep <user>` - to check if a user has a password set up or not (*, ! or empty string after the user name indicates that no password has been set up)
+* `cat /etc/group` - view groups
 
 ## Search
 * Find all files in a directory containing some string: `grep -R <"some string"> *`
@@ -69,7 +70,9 @@
 
 ## User management
 - Check which users exist: `cat /etc/passwd`
+- Check which groups exist: `cat /etc/group`
 - Switch user: `su <user>`
+
 
 ## Wifi
 * List available wifi connections (and get UUID): `nmlci c`
