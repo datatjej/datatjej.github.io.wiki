@@ -7,3 +7,6 @@
 
 ## Build your images
 - `docker compose build`
+
+## List all docker containers (running and stopped)
+- docker ps --all
