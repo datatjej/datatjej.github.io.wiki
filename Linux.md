@@ -16,6 +16,9 @@
 * Check no of CPUs: `lscpu`
 * Check hardware specs: `sudo lshw -short` 
 
+## IP address
+* `hostname -I` - returns the IP address(es) assigned to the host.
+
 ## Memory and Disk Usage
 * Check disk space of file system:  `df -H`
 * Check total physical memory (RAM):  `grep MemTotal /proc/meminfo` (or more detailed, in KB: `free`)
