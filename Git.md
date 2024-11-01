@@ -1,6 +1,9 @@
 ## Aliases
 - `git config --global alias.<alias> "<command without git prefix>"` <br> (e.g. `git config --global alias.co "checkout"`)
 
+## Compare branches
+- `git diff <other_branch> -- <file_path>`: compare a file in your currently checked out branch to another branch's version of that file
+
 ## Fix mistakes
 - `git reset --hard`: revert index and files to a previous commit
 - `git reset --soft HEAD~1`: revert back to previous commit while preserving changes in files
