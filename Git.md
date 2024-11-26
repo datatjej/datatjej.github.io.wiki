@@ -16,7 +16,10 @@
 - `git push origin -d <branch-name>` - delete branch remotely
 
 ## Rebase 
-- `git pull --rebase=i origin main` - fetch origin/main and rebase your currently checked out feature branch onto the remote main branch. 
+- `git pull --rebase=i origin main` - fetch origin/main and rebase your currently checked out feature branch onto the remote main branch.<br> 
+<br> OR:
+1) `git fetch origin main`
+2) `git rebase origin/main`
 
 ## Track remote branch
 - Create and checkout a local branch tracking a remote branch: `git checkout --track origin/<remote_branch>`
