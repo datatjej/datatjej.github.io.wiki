@@ -8,6 +8,9 @@
 * `crontab -l` - list all scheduled cron jobs
 * `crontab -e` - edit the current crontab, using the editor specified in the environment variable VISUAL or EDITOR
 
+## Desktop shortcuts
+* `ctrl + alt + t` - open the terminal
+
 ## General System Info
 * Check Linux distribution: `hostnamectl`
 * Check total physical memory:  `grep MemTotal /proc/meminfo` (or more detailed: `free`)
