@@ -10,6 +10,8 @@
 
 ## Desktop shortcuts
 * `ctrl + alt + t` - open the terminal
+* `ctrl + shift + t` - open a new terminal tab
+* `ctrl + page up/down` - switch between terminal tabs
 * `OS key ("Windows key")` - see all open application windows
 
 ## General System Info
