@@ -10,6 +10,7 @@
 
 ## Desktop shortcuts
 * `ctrl + alt + t` - open the terminal
+* `OS key ("Windows key")` - see all open application windows
 
 ## General System Info
 * Check Linux distribution: `hostnamectl`
