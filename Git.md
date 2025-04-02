@@ -41,3 +41,13 @@
 
 ## Remove merged feature branches (locally)
 - `git branch --merged | grep -Ev "(^\*|master|main|other-branch-to-skip)" | xargs git branch -d`
+
+## Sortcuts
+1. Create `~/.bash_aliases`
+2. Add some aliases: 
+``` bash
+alias gl='git log'
+alias gco= 'git checkout'
+alias gcm='git commit -m'
+```
+3. Restart your terminal.
