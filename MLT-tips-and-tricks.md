@@ -30,10 +30,10 @@ Welcome to the datatjej.github.io wiki!
 * `tmux ls` - list all your active tmux sessions
 * `tmux new -s name_of_session` - create a tmux session with a specific name
 * `tmux kill-session -t name_of_session` - kill a specific tmux session
-* `Ctrl-b + d` - detach from a session (do `ctrl-b` first, then press `d`) 
+* `Ctrl+b and then d` - detach from a session (do `ctrl-b` first, then press `d`) 
 * `tmux attach-session -t name_of_session` - reattach to session
-- `Ctrl-b + [` - to be able to scroll through iPython output (e.g. from Jupyter Notebook, in order to see URL+token)
-- `Ctrl-c` - to exit scroll/copy mode.  
+- `Ctrl+b and then [` - to be able to scroll through iPython output (e.g. from Jupyter Notebook, in order to see URL+token)
+- `Ctrl+c` - to exit scroll/copy mode.  
 
 ## Manage virtual environments
 * `conda info --envs` - list all virtual environments
