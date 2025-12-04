@@ -8,3 +8,9 @@
 
 ## Generate
 - Test: Hover over class you want to create test for and press `alt + Enter` and chose `Create test`.
+
+## Compare current branch to another branch
+1) Do a `git fetch`
+2) Go to `Git` --> `Branches`
+3) Click on the branch you want to compare your current branch to and choose `Show Diff With Working Tree` (a new window will open)
+4) Use the right and left errors in the GUI to switch between classes
